@@ -7,3 +7,6 @@
 
 ##### Enregistrer un nouvel utilisateur
 - [<code>POST</code> /signup](https://github.com/GLO3102/UMovie/wiki/2.2-Enregistrer-un-nouvel-utilisateur#post-signup)
+
+##### Token information
+- [<code>GET</code> /tokenInfo](https://github.com/GLO3102/UMovie/wiki/2.3-Token-information#get-tokeninfo)
