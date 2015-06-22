@@ -23,3 +23,9 @@
 - [<code>GET</code> /search/users](https://github.com/GLO3102/UMovie/wiki/2.6-Utilisateurs#get-searchuser)
 - [<code>POST</code> /follow](https://github.com/GLO3102/UMovie/wiki/2.6-Utilisateurs#post-follow)
 - [<code>DELETE</code> /follow/:id](https://github.com/GLO3102/UMovie/wiki/2.6-Utilisateurs#delete-followid)
+
+##### Acteurs
+
+##### Films
+
+##### Séries télévisées
