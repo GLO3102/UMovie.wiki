@@ -28,6 +28,8 @@
 
 ##### Films
 
+- [<code>GET</code> /movies/:id](https://github.com/GLO3102/UMovie/wiki/2.8-Films#get-moviesid)
+
 ##### Séries télévisées
 
 ##### Watchlists
