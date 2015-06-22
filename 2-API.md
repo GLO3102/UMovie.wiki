@@ -25,9 +25,10 @@
 - [<code>DELETE</code> /follow/:id](https://github.com/GLO3102/UMovie/wiki/2.6-Utilisateurs#delete-followid)
 
 ##### Acteurs
+- [<code>GET</code> /actors/:id](https://github.com/GLO3102/UMovie/wiki/2.7-Acteurs#get-actorsid)
+- [<code>GET</code> /actors/:id/movies](https://github.com/GLO3102/UMovie/wiki/2.7-Acteurs#get-actorsidmovies)
 
 ##### Films
-
 - [<code>GET</code> /movies/:id](https://github.com/GLO3102/UMovie/wiki/2.8-Films#get-moviesid)
 
 ##### Séries télévisées
