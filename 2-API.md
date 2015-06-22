@@ -10,3 +10,7 @@
 
 ##### Token information
 - [<code>GET</code> /tokenInfo](https://github.com/GLO3102/UMovie/wiki/2.3-Token-information#get-tokeninfo)
+
+##### Genres
+- [<code>GET</code> /genres/movies](https://github.com/GLO3102/UMovie/wiki/2.4-Genres#get-genresmovies)
+- [<code>GET</code> /genres/tvshows](https://github.com/GLO3102/UMovie/wiki/2.4-Genres#get-genrestvshows)
