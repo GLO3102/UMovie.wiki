@@ -14,3 +14,10 @@
 ##### Genres
 - [<code>GET</code> /genres/movies](https://github.com/GLO3102/UMovie/wiki/2.4-Genres#get-genresmovies)
 - [<code>GET</code> /genres/tvshows](https://github.com/GLO3102/UMovie/wiki/2.4-Genres#get-genrestvshows)
+
+##### Utilisateurs
+- [<code>GET</code> /users](https://github.com/GLO3102/UMovie/wiki/2.6-Utilisateurs#get-users)
+- [<code>GET</code> /users/:id](https://github.com/GLO3102/UMovie/wiki/2.6-Utilisateurs#get-usersid)
+- [<code>GET</code> /search/users](https://github.com/GLO3102/UMovie/wiki/2.6-Utilisateurs#get-searchuser)
+- [<code>POST</code> /follow](https://github.com/GLO3102/UMovie/wiki/2.6-Utilisateurs#post-follow)
+- [<code>DELETE</code> /follow/:id](https://github.com/GLO3102/UMovie/wiki/2.6-Utilisateurs#delete-followid)
