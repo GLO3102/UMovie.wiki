@@ -1,6 +1,6 @@
 ### UMovie hébergé
 
-Documentation à venir.
+À venir.
 
 ### [Exécuter UMovie localement](https://github.com/GLO3102/UMovie/wiki/1.-Installation-locale-UMovie)
 
