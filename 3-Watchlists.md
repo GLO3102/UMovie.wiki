@@ -192,3 +192,24 @@ La watchlist ne contient plus le film à l'id `trackId` dans la liste `movies`.
     "id": "12345"
 }
 ```
+
+#### <code>DELETE</code> /watchlists/:id
+
+Permet de supprimer la watchlist correspondant à l'id `id` demandé.
+
+###### Entrée
+
+>Token d'authentification nécessaire
+
+** Aucun paramètres ** 
+
+###### Sortie
+Exemple:
+
+La watchlist n'existe plus.
+
+```JSON
+{
+    "message": "Watchlist ID deleted successfully."
+}
+```
