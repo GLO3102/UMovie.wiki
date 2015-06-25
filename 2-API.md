@@ -37,3 +37,10 @@
 - [<code>GET</code> /tvshows/season/:id/episodes](https://github.com/GLO3102/UMovie/wiki/2.9-S%C3%A9ries-t%C3%A9l%C3%A9vis%C3%A9es#get-tvshowsseasonidepisodes)
 
 ##### Watchlists
+- [<code>GET</code> /watchlists](https://github.com/GLO3102/UMovie/wiki/3-Watchlists#get-watchlists)
+- [<code>GET</code> /watchlists/:id](https://github.com/GLO3102/UMovie/wiki/3-Watchlists#get-watchlistsid)
+- [<code>POST</code> /watchlists](https://github.com/GLO3102/UMovie/wiki/3-Watchlists#post-watchlists)
+- [<code>PUT</code> /watchlists/:id](https://github.com/GLO3102/UMovie/wiki/3-Watchlists#put-watchlistsid)
+- [<code>POST</code> /watchlists/:id/movies](https://github.com/GLO3102/UMovie/wiki/3-Watchlists#post-watchlistsidmovies)
+- [<code>DELETE</code> /watchlists/:id/movies/:trackId](https://github.com/GLO3102/UMovie/wiki/3-Watchlists#delete-watchlistsidmoviestrackid)
+- [<code>DELETE</code> /watchlists/:id](https://github.com/GLO3102/UMovie/wiki/3-Watchlists#delete-watchlistsid)
