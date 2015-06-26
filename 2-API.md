@@ -16,6 +16,11 @@
 - [<code>GET</code> /genres/tvshows](https://github.com/GLO3102/UMovie/wiki/2.4-Genres#get-genrestvshows)
 
 ##### Recherche
+- [<code>GET</code> /search](https://github.com/GLO3102/UMovie/wiki/2.5.1-Recherche-globale)
+- [<code>GET</code> /search/movies](https://github.com/GLO3102/UMovie/wiki/2.5.2-Recherche-par-film)
+- [<code>GET</code> /search/tvshows/episodes](https://github.com/GLO3102/UMovie/wiki/2.5.3-Recherche-par-%C3%A9pisode-de-s%C3%A9rie-t%C3%A9l%C3%A9vis%C3%A9e)
+- [<code>GET</code> /search/tvshows/seasons](https://github.com/GLO3102/UMovie/wiki/2.5.4-Recherche-par-saison-de-s%C3%A9rie-t%C3%A9l%C3%A9vis%C3%A9e)
+- [<code>GET</code> /search/actors](https://github.com/GLO3102/UMovie/wiki/2.5.5-Recherche-par-acteur)
 
 ##### Utilisateurs
 - [<code>GET</code> /users](https://github.com/GLO3102/UMovie/wiki/2.6-Utilisateurs#get-users)
