@@ -93,7 +93,7 @@ Permet de modifier la watchlist à l'`id` demandé.
 
 ** Paramètres d'entrée ** 
 
-`owner` et `movies` _est seulement nécessaire pour utilisation sans token_
+`owner` _est seulement nécessaire pour utilisation sans token_
 
 ```JSON
 {
