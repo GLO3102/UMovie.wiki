@@ -93,12 +93,13 @@ Permet de modifier la watchlist à l'`id` demandé.
 
 ** Paramètres d'entrée ** 
 
-`owner` _est seulement nécessaire pour utilisation sans token_
+`owner` et `movies` _est seulement nécessaire pour utilisation sans token_
 
 ```JSON
 {
   "name": "Watchlist name",
-  "owner": "owner@mail.com" 
+  "owner": "owner@mail.com",
+  "movies" : []
 }
 ```
 
