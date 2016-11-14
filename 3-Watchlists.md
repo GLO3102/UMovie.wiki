@@ -61,6 +61,7 @@ Permet de créer une nouvelle watchlist.
 ** Paramètres d'entrée ** 
 
 `owner` _est seulement nécessaire pour utilisation sans token_
+le contentType doit etre imperativement 'application/json'
 
 ```JSON
 {
